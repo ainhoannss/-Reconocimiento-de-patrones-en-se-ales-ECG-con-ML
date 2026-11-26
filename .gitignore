@@ -1,0 +1,20 @@
+# Dataset excluded from GitHub
+notebooks/data/all_anotaciones.csv
+
+# Python virtual environments
+.venv/
+venv/
+.venv_old/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# macOS system files
+.DS_Store
+
+# Local environment configuration
+.env
