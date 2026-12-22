@@ -1,14 +1,12 @@
-# Dataset excluded from GitHub
-notebooks/data/all_anotaciones.csv
-
 # Python virtual environments
 .venv/
 venv/
-.venv_old/
+env/
 
 # Python cache and compiled files
 __pycache__/
 *.pyc
+*.pyo
 
 # Jupyter Notebook checkpoints
 .ipynb_checkpoints/
@@ -16,5 +14,23 @@ __pycache__/
 # macOS system files
 .DS_Store
 
-# Local environment configuration
+# IDE configuration
+.vscode/
+
+# Clinical data and generated datasets
+notebooks/data/
+*.mat
+*.npz
+
+# Trained models and checkpoints
+*.pt
+*.pth
+*.ckpt
+
+# Temporary files and logs
+*.tmp
+*.log
+
+# Environment variables and credentials
 .env
+.env.local
